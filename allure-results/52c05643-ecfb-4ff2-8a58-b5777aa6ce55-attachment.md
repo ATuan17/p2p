@@ -1,0 +1,5 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]: "{\"accessToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aWQiOiJiZmU1Mzc2MC1jMTNmLTQyNzEtOWUxNC02MGNmNmUxNzI3YjgiLCJ1cG4iOiJjbG91ZHVzZXIyQGFwcHZpdHkuY29tIiwicHZkIjoiTWljcm9zb2Z0IiwiZXhwIjoxNzU3NDk4MjI3NjkwfQ.rMfrML3S8twVa2JYtJIgI96Sy_eIQ1QvB1ljqXU-5SE\",\"refreshToken\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aWQiOiJiZmU1Mzc2MC1jMTNmLTQyNzEtOWUxNC02MGNmNmUxNzI3YjgiLCJ1cG4iOiJjbG91ZHVzZXIyQGFwcHZpdHkuY29tIiwicHZkIjoiTWljcm9zb2Z0IiwiZXhwIjoxNzU4MDk5NDI3NjkxfQ.nNbJDblT5gL6yj3UfcirLn-HvoWBZbXsm5q3XIQpQYA\"}"
+```

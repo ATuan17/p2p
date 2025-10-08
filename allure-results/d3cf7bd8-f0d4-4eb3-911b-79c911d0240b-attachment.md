@@ -1,0 +1,55 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e7] [cursor=pointer]:
+      - img [ref=e8] [cursor=pointer]
+      - generic [ref=e9] [cursor=pointer]: P2P System
+    - generic [ref=e10]:
+      - img [ref=e11] [cursor=pointer]:
+        - img [ref=e12] [cursor=pointer]
+        - generic [ref=e16] [cursor=pointer]: 9+
+      - generic [ref=e22] [cursor=pointer]: z Cloud User 02 (TA)
+  - generic [ref=e29]:
+    - heading "Welcome z Cloud User 02 (TA) to" [level=1] [ref=e30]
+    - heading "Procure-To-Pay System" [level=2] [ref=e31]
+    - region "scrollable content" [ref=e36]:
+      - generic [ref=e38]:
+        - button "ePayment" [ref=e40] [cursor=pointer]:
+          - generic [ref=e42] [cursor=pointer]:
+            - img [ref=e43] [cursor=pointer]:
+              - img [ref=e44] [cursor=pointer]
+            - generic [ref=e52] [cursor=pointer]: ePayment
+        - button "eLedger Booking" [ref=e56] [cursor=pointer]:
+          - generic [ref=e58] [cursor=pointer]:
+            - img [ref=e59] [cursor=pointer]:
+              - img [ref=e60] [cursor=pointer]
+            - generic [ref=e69] [cursor=pointer]: eLedger Booking
+        - button "eBank Transfer" [ref=e73] [cursor=pointer]:
+          - generic [ref=e75] [cursor=pointer]:
+            - img [ref=e76] [cursor=pointer]:
+              - img [ref=e77] [cursor=pointer]
+            - generic [ref=e86] [cursor=pointer]: eBank Transfer
+        - button "eBudget" [ref=e90] [cursor=pointer]:
+          - generic [ref=e92] [cursor=pointer]:
+            - img [ref=e93] [cursor=pointer]:
+              - img [ref=e94] [cursor=pointer]
+            - generic [ref=e100] [cursor=pointer]: eBudget
+        - button "eTravel" [ref=e104] [cursor=pointer]:
+          - generic [ref=e106] [cursor=pointer]:
+            - img [ref=e107] [cursor=pointer]:
+              - img [ref=e108] [cursor=pointer]
+            - generic [ref=e116] [cursor=pointer]: eTravel
+        - button "IT Support" [ref=e120] [cursor=pointer]:
+          - generic [ref=e122] [cursor=pointer]:
+            - img [ref=e123] [cursor=pointer]:
+              - img [ref=e124] [cursor=pointer]
+            - generic [ref=e131] [cursor=pointer]: IT Support
+        - button "Administration Center" [ref=e135] [cursor=pointer]:
+          - generic [ref=e137] [cursor=pointer]:
+            - img [ref=e138] [cursor=pointer]:
+              - img [ref=e139] [cursor=pointer]
+            - generic [ref=e145] [cursor=pointer]: Administration Center
+  - generic [ref=e151]: © 2025 P2P System. All rights reserved.
+```
